@@ -1,0 +1,13 @@
+{
+  "name": "product-management-system",
+  "version": "1.0.0",
+  "description": "Health E-Commerce Product Management System",
+  "main": "test.js",
+  "type": "module",
+  "scripts": {
+    "start": "node test.js",
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
